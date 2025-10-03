@@ -1,0 +1,32 @@
+body {
+    color:aliceblue;
+    background-color: black;
+    margin: 0px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-bottom: 100px;
+}
+
+header{
+    color:deepskyblue;
+    font-size: 32px;
+    padding: 10px;
+    border-bottom: solid 2px rgb(rgb(206, 91, 91));
+}
+
+.chamada {
+    padding-bottom: 80px;
+    padding-top: 80px;
+    display: flex;
+    justify-content: center;
+    background-color: rgb(red, hsl(120, 54%, 49%), blue);
+
+}
+   
+.chamada-texto{
+    margin-right: 3%;
+}
+
+h1{
+    font-size: 40px;
+    color:blue;
+}
